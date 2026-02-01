@@ -1,0 +1,8 @@
+{
+  "name": "Moment Extender",
+  "description": "An AI-powered video storyteller that takes short moments and extends them into complete narratives using Gemini analysis and Veo video generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
